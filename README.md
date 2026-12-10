@@ -9,6 +9,8 @@ This repository is the working out behind the article
 **[The Transfer Tax](https://www.linkedin.com/pulse/transfer-tax-anupam-kumar-girne/)**.
 It exists so the argument can be checked rather than believed.
 
+More articles with runnable code arrive monthly in **[The Evidence Ledger](https://www.linkedin.com/newsletters/7536721100077158400/)**, my LinkedIn newsletter.
+
 Everything here is runnable. Every number quoted in the article is produced by
 `scripts/run_scenarios.py`, not typed into a slide.
 
@@ -354,7 +356,7 @@ Run it and find out. That is what the repository is for.
 transfer_tax/model.py       transfer tax, routing accuracy, break-even
 transfer_tax/pooling.py     exact Erlang C, pooled vs fragmented queues
 scripts/run_scenarios.py    reproduces every figure in the article
-tests/test_model.py         27 property tests: convexity, monotonicity, bounds
+tests/test_model.py         43 property tests: convexity, monotonicity, bounds
 RESEARCH.md                 annotated bibliography, and the claims I rejected
 ```
 
@@ -372,7 +374,11 @@ Anonymised is fine.
 
 MIT. Use it, fork it, argue with it.
 
-Article: **[The Transfer Tax](https://www.linkedin.com/pulse/transfer-tax-anupam-kumar-girne/)**
-(also in [ARTICLE.md](ARTICLE.md))
+## Follow the work
 
-— [Anupam Kumar](https://www.linkedin.com/in/anupamkumarau/)
+- **Read the article:** [The Transfer Tax](https://www.linkedin.com/pulse/transfer-tax-anupam-kumar-girne/), also in [ARTICLE.md](ARTICLE.md)
+- **Get the next one:** [The Evidence Ledger](https://www.linkedin.com/newsletters/7536721100077158400/), my monthly LinkedIn newsletter. Each edition links the code behind it.
+- **Useful?** Star this repo, or [follow me on GitHub](https://github.com/akumarau).
+- **Questions or corrections:** [open an issue](https://github.com/akumarau/transfer-tax/issues/new).
+
+Anupam Kumar · [LinkedIn](https://www.linkedin.com/in/akumarau)
